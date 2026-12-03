@@ -1,9 +1,9 @@
-<div align="center"> 
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Rutuja%20Patil&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer&descAlignY=58&descSize=22" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Rutuja%20Patil&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Java%20Developer&descAlignY=58&descSize=22" alt="header" />
 
 <a href="https://github.com/Rutuja-0508/Rutuja-0508">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2DA9F0&center=true&vCenter=true&width=700&lines=Java+Backend+Developer+%7C+Pune%2C+India;Building+APIs+%26+client-server+systems;Computer+Engineering+Graduate+%7C+Class+of+2025;Open+to+Fresher+%2F+Entry-Level+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2DA9F0&center=true&vCenter=true&width=700&lines=Computer+Engineering+Student+%7C+Pune%2C+India;Learning+Java+backend+%26+building+projects;Batch+of+2028;Open+to+Internships+%26+Learning+Opportunities" alt="Typing SVG" />
 </a>
 
 <p>
@@ -18,14 +18,14 @@
 
 ## 👩‍💻 About Me
 
-I'm a **Computer Engineering graduate (2025, Savitribai Phule Pune University)** and a **Java backend developer** who enjoys turning ideas into working software, from socket-level networking to browser-based computer-vision apps.
+I'm a **Computer Engineering student (batch of 2028)** who enjoys turning ideas into working software, from socket-level networking in Java to browser-based computer-vision apps.
 
-- ☕ Building backend skills in **Java**: OOP, collections, multithreading, sockets, I/O streams
+- ☕ Building skills in **Java**: OOP, collections, multithreading, sockets, I/O streams
 - 🔌 Exploring **client-server communication** and networking
 - 🌐 Comfortable with **HTML, CSS, JavaScript** for full-stack projects
 - 🤖 Curious about **AI, computer vision and XR**
 - 🧩 Practising **Data Structures & Algorithms** regularly
-- 🎯 Looking for a **fresher / entry-level Java backend role**
+- 🎯 Looking for **internships, open-source and project opportunities** to grow
 
 ---
 
@@ -89,7 +89,7 @@ I'm a **Computer Engineering graduate (2025, Savitribai Phule Pune University)**
 - Building REST APIs and database-backed applications with **Spring Boot**
 - Solving DSA problems consistently
 - Shipping projects with clean READMEs, tests and live demos
-- Growing into a job-ready backend engineer
+- Growing into a job-ready software engineer by 2028
 
 ---
 
