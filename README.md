@@ -1,17 +1,16 @@
 <div align="center">
 
-# Hi, I'm Rutuja Patil! 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Rutuja%20Patil&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer&descAlignY=58&descSize=22" alt="header" />
 
-### Computer Engineering Student | Aspiring Software Engineer
-
-Building projects, solving problems, and learning by coding.
-
-<a href="https://github.com/Rutuja-0508">
-  <img src="https://img.shields.io/badge/GitHub-Rutuja--0508-181717?style=for-the-badge&logo=github" alt="GitHub">
+<a href="https://github.com/Rutuja-0508/Rutuja-0508">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2DA9F0&center=true&vCenter=true&width=700&lines=Java+Backend+Developer+%7C+Pune%2C+India;Building+APIs+%26+client-server+systems;Computer+Engineering+Graduate+%7C+Class+of+2025;Open+to+Fresher+%2F+Entry-Level+Roles" alt="Typing SVG" />
 </a>
-<a href="https://www.linkedin.com/in/rutuja-patil-76887131a/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
-</a>
+
+<p>
+  <a href="https://www.linkedin.com/in/rutuja-patil-76887131a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
+  <a href="https://github.com/Rutuja-0508?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View_All-181717?style=for-the-badge&logo=github" alt="Repos"></a>
+  <img src="https://komarev.com/ghpvc/?username=Rutuja-0508&label=Profile+Views&color=2c5364&style=for-the-badge" alt="Profile views">
+</p>
 
 </div>
 
@@ -19,133 +18,86 @@ Building projects, solving problems, and learning by coding.
 
 ## 👩‍💻 About Me
 
-I'm a third-year Computer Engineering student interested in software development, problem-solving, and building practical applications.
+I'm a **Computer Engineering graduate (2025, Savitribai Phule Pune University)** and a **Java backend developer** who enjoys turning ideas into working software, from socket-level networking to browser-based computer-vision apps.
 
-I enjoy exploring new technologies, experimenting with ideas, and turning what I learn into working projects.
-
-* 🎓 Studying Computer Engineering.
-* 💻 Practicing C, C++, Java, and JavaScript.
-* 🌐 Exploring web development and full-stack technologies.
-* 🤖 Interested in AI, computer vision, and extended reality (XR).
-* 🔌 Exploring client-server communication and networking through Java.
-* 🚀 Building projects to strengthen my software development skills.
-* 🎯 Working toward becoming a skilled, job-ready software engineer.
+- ☕ Building backend skills in **Java**: OOP, collections, multithreading, sockets, I/O streams
+- 🔌 Exploring **client-server communication** and networking
+- 🌐 Comfortable with **HTML, CSS, JavaScript** for full-stack projects
+- 🤖 Curious about **AI, computer vision and XR**
+- 🧩 Practising **Data Structures & Algorithms** regularly
+- 🎯 Looking for a **fresher / entry-level Java backend role**
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tech Stack
 
-### Programming Languages
+<div align="center">
 
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-</p>
+<img src="https://skillicons.dev/icons?i=java,c,cpp,js,html,css,git,github,vscode&perline=9" alt="Tech stack" />
 
-### Web Development
+</div>
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-</p>
-
-### Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">
-</p>
-
-*This is my learning and development toolkit. I'm continuing to expand my skills through practice and projects.*
+**Currently learning / exploring:** Spring Boot · REST APIs · MySQL / JDBC
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🎨 1. Air Canvas — Hand-Tracking Art Studio
-
-Draw in the air using hand gestures and a webcam.
-
-An interactive browser-based project exploring hand tracking and gesture-based drawing.
-
-**Technologies:** HTML, CSS, JavaScript, MediaPipe
-
-[![View Repository](https://img.shields.io/badge/View_Project-181717?style=for-the-badge\&logo=github)](https://github.com/Rutuja-0508/aircanvas)
-
-### 💬 2. Java Client-Server Chat Application
-
-A networking project exploring communication between a Java client and server using sockets.
-
-**Concepts:** Java, Socket Programming, Client-Server Communication, Input/Output Streams
-
-[![View Repository](https://img.shields.io/badge/View_Project-181717?style=for-the-badge\&logo=github)](https://github.com/Rutuja-0508/Java-Client-Server-Chat)
-
-### 🚦 3. Traffic Management System
-
-A project focused on traffic management and transportation-related problem-solving.
-
-Explore the source code and implementation details in the repository.
-
-[![View Repository](https://img.shields.io/badge/View_Project-181717?style=for-the-badge\&logo=github)](https://github.com/Rutuja-0508/E---TRFFIC-MANAGEMENT-SYSTEM)
+<!-- This section updates automatically. Add the topic "featured" to any repo to show it here. -->
+<!--FEATURED:START-->
+<!--FEATURED:END-->
 
 ---
 
-## 📚 Programming & Problem Solving
+## 🕒 Recently Updated Repositories
 
-I'm strengthening my programming fundamentals through coding practice and structured learning repositories.
-
-| Repository                                                                | Focus                               |
-| ------------------------------------------------------------------------- | ----------------------------------- |
-| [C Programming](https://github.com/Rutuja-0508/C_Programming)             | C fundamentals and logic building   |
-| [C++ Programming](https://github.com/Rutuja-0508/cpp_programming)         | C++ programming practice            |
-| [Java Programming](https://github.com/Rutuja-0508/Java_programming)       | Java fundamentals and practice      |
-| [Data Structures](https://github.com/Rutuja-0508/Data_Structures)         | Data structures and problem-solving |
-| [JavaScript Learning](https://github.com/Rutuja-0508/JavaScript_Learning) | JavaScript concepts and practice    |
+<!-- This section updates automatically every day and on every push. -->
+<!--RECENT:START-->
+<!--RECENT:END-->
 
 ---
 
-## 📈 GitHub Overview
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rutuja-0508&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rutuja-0508&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rutuja-0508&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rutuja-0508&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
+<img src="https://streak-stats.demolab.com?user=Rutuja-0508&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rutuja-0508&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rutuja-0508/Rutuja-0508/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rutuja-0508/Rutuja-0508/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Rutuja-0508/Rutuja-0508/output/github-snake.svg" />
+  </picture>
 </div>
 
 ---
 
 ## 🌱 What I'm Working Toward
 
-* Improving my programming and problem-solving skills.
-* Practicing data structures and algorithms.
-* Developing practical applications.
-* Learning web development and database integration.
-* Understanding software engineering concepts and development workflows.
-* Building a portfolio of projects that demonstrates my growth.
-
----
-
-## 🤝 Let's Connect!
-
-I'm happy to connect with fellow developers, students, and people interested in technology.
-
-<p>
-  <a href="https://github.com/Rutuja-0508">GitHub</a> •
-  <a href="https://www.linkedin.com/in/rutuja-patil-76887131a/">LinkedIn</a>
-</p>
+- Building REST APIs and database-backed applications with **Spring Boot**
+- Solving DSA problems consistently
+- Shipping projects with clean READMEs, tests and live demos
+- Growing into a job-ready backend engineer
 
 ---
 
 <div align="center">
 
-**Thanks for visiting my profile!** ✨
+**Let's connect!** 🤝 
+[LinkedIn](https://www.linkedin.com/in/rutuja-patil-76887131a/) • [GitHub](https://github.com/Rutuja-0508)
 
-*Learning, building, and improving one project at a time.*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" alt="footer" />
 
 </div>
