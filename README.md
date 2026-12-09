@@ -45,6 +45,12 @@ I'm a **Computer Engineering student (batch of 2028)** who enjoys turning ideas 
 
 <!-- This section updates automatically. Add the topic "featured" to any repo to show it here. -->
 <!--FEATURED:START-->
+### 📌 [C_Programming](https://github.com/Rutuja-0508/C_Programming)
+Programs and Assignments for Logic building 
+
+**Language:** C · ⭐ 0  
+
+
 ### 📌 [python_programming](https://github.com/Rutuja-0508/python_programming)
 A collection of Python programs, coding exercises, and practice projects covering Python fundamentals, problem-solving, and programming concepts.
 
@@ -57,12 +63,6 @@ Programs and Assignments for Logic building -DSA
 **Language:** C · ⭐ 0  
 
 
-### 📌 [Java_programming](https://github.com/Rutuja-0508/Java_programming)
-Programs and Assignments for Logic building - Java
-
-**Language:** Java · ⭐ 0  
-
-
 <!--FEATURED:END-->
 
 ---
@@ -73,11 +73,11 @@ Programs and Assignments for Logic building - Java
 <!--RECENT:START-->
 | Repository | Description | Language | Updated |
 | --- | --- | --- | --- |
+| [C_Programming](https://github.com/Rutuja-0508/C_Programming) | Programs and Assignments for Logic building  | C | Dec 2026 |
 | [python_programming](https://github.com/Rutuja-0508/python_programming) | A collection of Python programs, coding exercises, and practice projects covering Python fundamentals, problem-solving, and programming concepts. | Python | Dec 2026 |
 | [Data_Structures](https://github.com/Rutuja-0508/Data_Structures) | Programs and Assignments for Logic building -DSA | C | Dec 2026 |
 | [Java_programming](https://github.com/Rutuja-0508/Java_programming) | Programs and Assignments for Logic building - Java | Java | Dec 2026 |
 | [JavaScript_Learning](https://github.com/Rutuja-0508/JavaScript_Learning) | A collection of my JavaScript learning journey, including basic concepts, coding exercises, problem-solving, and mini-projects as I build my skills in web development. | JavaScript | Nov 2026 |
-| [C_Programming](https://github.com/Rutuja-0508/C_Programming) | Programs and Assignments for Logic building  | C | Nov 2026 |
 | [cpp_programming](https://github.com/Rutuja-0508/cpp_programming) | Programs and Assignments for Logic building -cpp | C++ | Oct 2026 |
 <!--RECENT:END-->
 
